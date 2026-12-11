@@ -36,4 +36,4 @@ if __name__ == "__main__":
     # asyncio.run(get_all_tools())
     # query="Latest news about AI"
     # asyncio.run(tavily_mcp_search(query))
-    asyncio.run(get_all_tools())
+    asyncio.run(get_all_tools( ))
